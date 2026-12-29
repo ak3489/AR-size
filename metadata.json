@@ -1,0 +1,6 @@
+{
+  "name": "空间量尺",
+  "description": "输入物体真实长宽高，通过 AR 在现实空间中按 1:1 比例摆放半透明立方体，直观预览家具与家电尺寸并兼容无 ARCore / 鸿蒙设备。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

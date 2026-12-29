@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">空间量尺</string>
+    <string name="app_subtitle">真实 1:1 比例 · AR 空间预演</string>
+    <string name="unit_cm">厘米 (cm)</string>
+    <string name="unit_m">米 (m)</string>
+    <string name="label_length">长度 (L)</string>
+    <string name="label_width">宽度 (W)</string>
+    <string name="label_height">高度 (H)</string>
+    <string name="btn_start_ar">开始 AR 预览</string>
+    <string name="btn_reset">重置</string>
+    <string name="btn_back">返回</string>
+    <string name="btn_place_here">放置到当前位置</string>
+    <string name="hint_scan_floor">请缓慢移动手机扫描地面</string>
+    <string name="hint_tap_to_place">检测到平面，点击屏幕放置物体</string>
+    <string name="hint_placed_gestures">单指拖动移动 · 双指旋转 · 尺寸已锁定 1:1</string>
+    <string name="badge_scale_locked">尺寸已锁定 1:1</string>
+    <string name="permission_camera_title">需要相机权限</string>
+    <string name="permission_camera_desc">AR 尺寸预览需要使用摄像头识别现实平面，并按 1:1 真实比例叠加虚拟立方体。</string>
+    <string name="btn_grant_permission">授权相机权限</string>
+    <string name="btn_open_settings">前往系统设置</string>
+    <string name="fallback_mode_title">兼容空间预览模式</string>
+    <string name="compat_info_title">AR 引擎与鸿蒙兼容说明</string>
+    <string name="cd_back">返回首页</string>
+    <string name="cd_reset">重置放置</string>
+    <string name="cd_rotate_left">向左旋转45度</string>
+    <string name="cd_rotate_right">向右旋转45度</string>
+    <string name="cd_compat_info">查看AR兼容性说明</string>
+    <string name="cd_hero_banner">AR 家具尺寸空间预览示意图</string>
+    <string name="cd_switch_mode">切换预览模式</string>
+</resources>
