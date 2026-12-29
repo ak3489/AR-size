@@ -19,4 +19,4 @@ debug.keystore
 .android-preview/
 *.apk
 *.aab
-
+public/assets/aistudio/
