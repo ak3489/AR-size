@@ -205,6 +205,15 @@
       color: var(--blue); font-weight: 700; font-size: 0.8rem;
     }
     .qr-open:hover { text-decoration: underline; }
+    @media (max-width: 640px) {
+      .qr-open {
+        justify-self: stretch; display: block; width: 100%; box-sizing: border-box;
+        text-align: center; padding: 12px 14px; border-radius: 12px;
+        background: var(--grad); color: #fff; font-size: 0.92rem;
+        box-shadow: 0 8px 20px rgba(37, 99, 235, 0.24);
+      }
+      .qr-open:hover { text-decoration: none; }
+    }
 
     /* ---------- Stats strip ---------- */
     .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 44px; }
